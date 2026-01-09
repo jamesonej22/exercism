@@ -1,0 +1,18 @@
+[package]
+edition = "2024"
+name = "binary_search"
+version = "0.1.0"
+
+[lib]
+doctest = false
+
+# Not all libraries from crates.io are available in Exercism's test runner.
+# The full list of available libraries is here:
+# https://github.com/exercism/rust-test-runner/blob/main/local-registry/Cargo.toml
+[dependencies]
+
+[features]
+generic = []
+
+[lints.clippy]
+needless_borrows_for_generic_args = "allow"
